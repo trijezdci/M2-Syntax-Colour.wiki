@@ -19,9 +19,7 @@ For any Modula-2 source code section in your LaTeX document, create a Modula-2 e
 
 ```latex
 \begin{Modula2}
-FOR value-- IN [1..99] OF CARDINAL DO
-  WRITE value, `` bottles of beer, take one down and pass it around.\n``
-END; (* FOR *)
+(* your source code goes here *)
 \end(Modula2)
 ```
 
@@ -33,3 +31,19 @@ and render your Modula-2 source code using the chosen font with syntax highlight
 * String literals are rendered in dark grey
 * Comments are rendered in grey italic
 * Pragmas are rendered in bold grey (ISO and R10 dialects only)
+
+### Example
+
+```latex
+A statement of the form
+\begin{Modula2}
+FOR value-- IN [1..99] OF CARDINAL DO
+  WRITE value, `` bottles of beer, take one down and pass it around.\n``
+END; (* FOR *)
+\end(Modula2)
+iterates over subrange \inl{[1..99] of type \inl{CARDINAL} in descending order.
+```
+will render
+
+![rendering sample](https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/png/M2-Syntax-Highlighting-in-LaTeX.png)
+
