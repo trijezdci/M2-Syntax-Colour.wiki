@@ -20,7 +20,7 @@ For any Modula-2 source code section in your LaTeX document, create a Modula-2 e
 ```latex
 \begin{Modula2}
 FOR value-- IN [1..99] OF CARDINAL DO
-  WRITE value, " bottles of beer, take one down and pass it around.\n"
+  WRITE value, ' bottles of beer, take one down and pass it around.\n'
 END; (* FOR *)
 \end(Modula2)
 ```
