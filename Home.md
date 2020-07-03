@@ -36,11 +36,13 @@ and render your Modula-2 source code using the chosen font with syntax highlight
 
 ```latex
 A statement of the form
+
 \begin{Modula2}
 FOR value-- IN [1..99] OF CARDINAL DO
   WRITE value, `` bottles of beer, take one down and pass it around.\n``
 END; (* FOR *)
 \end(Modula2)
+
 iterates over subrange \inl{[1..99] of type \inl{CARDINAL} in descending order.
 ```
 will render
