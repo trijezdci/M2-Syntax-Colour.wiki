@@ -7,9 +7,9 @@
 Copy-paste or include the contents of one of the following files into your LaTeX document,
 depending on the Modula-2 dialect you want to render:
 
-* for PIM : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/m2pim.in-situ.sty
-* for ISO : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/m2iso.in-situ.sty
-* for R10 : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/m2r10.in-situ.sty
+* for PIM : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/lst-m2pim.in-situ.sty
+* for ISO : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/lst-m2iso.in-situ.sty
+* for R10 : https://github.com/trijezdci/M2-Syntax-Colour/blob/master/LaTeX/lst-m2r10.in-situ.sty
 
 Adjust the line `\setfont{DejaVuSansMono-TLF}` to use the desired font in which the source should be rendered.
 
