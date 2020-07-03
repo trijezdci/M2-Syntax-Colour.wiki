@@ -1,6 +1,6 @@
 # Modula-2 Syntax Highlighting
 
-## Syntax highlighting in LaTeX
+## Modula-2 Syntax highlighting in LaTeX
 
 ### Setup
 
